@@ -192,3 +192,4 @@ MIT License — free to use, modify, and distribute.
 [GitHub](https://github.com/YOUR_USERNAME) · [LinkedIn](https://linkedin.com/in/YOUR_PROFILE) · [Upwork](https://www.upwork.com/freelancers/YOUR_PROFILE)
 
 > 💼 Available for Python freelance work — web scraping, automation, data pipelines.
+"# python-web-scraper" 
