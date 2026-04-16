@@ -188,8 +188,8 @@ MIT License — free to use, modify, and distribute.
 
 ## 👤 Author
 
-**Your Name**  
-[GitHub](https://github.com/YOUR_USERNAME) · [LinkedIn](https://linkedin.com/in/YOUR_PROFILE) · [Upwork](https://www.upwork.com/freelancers/YOUR_PROFILE)
+Anurajan
+[GitHub](https://github.com/anurajan666) · [LinkedIn](https://linkedin.com/in/anurajanmariyathas)
 
 > 💼 Available for Python freelance work — web scraping, automation, data pipelines.
 "# python-web-scraper" 
